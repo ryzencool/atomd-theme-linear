@@ -1,0 +1,20 @@
+{
+  "id": "theme-linear",
+  "name": "Linear theme",
+  "version": "1.0.0",
+  "minAtomdVersion": "1.7.0",
+  "description": "Linear-style: cool greys, indigo accent and tight 8px cards.",
+  "author": "atomd",
+  "api": 1,
+  "contributes": {
+    "themes": [
+      {
+        "id": "linear",
+        "name": "Linear",
+        "path": "themes/linear.json"
+      }
+    ]
+  },
+  "icon": "icon.svg",
+  "repo": "ryzencool/atomd-theme-linear"
+}
