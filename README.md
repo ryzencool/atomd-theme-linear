@@ -1,5 +1,7 @@
 # Linear for atomd
 
+[简体中文](README.zh-CN.md)
+
 Linear-style: cool greys, indigo accent and tight 8px cards.
 
 ![Linear, light](previews/light.png)

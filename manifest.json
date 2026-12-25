@@ -1,9 +1,17 @@
 {
   "id": "theme-linear",
-  "name": "Linear theme",
-  "version": "1.0.0",
+  "name": {
+    "en": "Linear theme",
+    "zh-CN": "Linear 主题",
+    "zh-TW": "Linear 主題"
+  },
+  "version": "1.1.0",
   "minAtomdVersion": "1.7.0",
-  "description": "Linear-style: cool greys, indigo accent and tight 8px cards.",
+  "description": {
+    "en": "Linear-style: cool greys, indigo accent and tight 8px cards.",
+    "zh-CN": "Linear 风格：冷灰色调，靛蓝强调色，紧凑的 8px 圆角卡片。",
+    "zh-TW": "Linear 風格：冷灰色調，靛藍強調色，緊湊的 8px 圓角卡片。"
+  },
   "author": "atomd",
   "api": 1,
   "contributes": {
